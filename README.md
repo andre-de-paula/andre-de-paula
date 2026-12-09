@@ -1,16 +1,17 @@
-## Hi there 👋
+# André de Paula Albernaz
 
-<!--
-**andre-de-paula/andre-de-paula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas na UNIGRAN, com previsão de formatura em dezembro de 2027.
 
-Here are some ideas to get you started:
+Buscando estágio remoto em desenvolvimento de software e suporte técnico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+Python, JavaScript, TypeScript, Java, C#, SQL, Git, HTML e CSS.
+
+## Outras habilidades
+
+Também entendo de hardware, manutenção de computadores, Windows e atendimento ao usuário.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/andré-de-paula-31b744329/
